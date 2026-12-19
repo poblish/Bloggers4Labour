@@ -1,0 +1,8 @@
+//
+// Prefix header for all source files of the 'B4L' target in the 'B4L' project
+//
+
+#ifdef __OBJC__
+    #import <Foundation/Foundation.h>
+    #import <UIKit/UIKit.h>
+#endif

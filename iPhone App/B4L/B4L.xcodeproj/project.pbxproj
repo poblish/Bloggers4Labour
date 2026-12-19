@@ -1,0 +1,530 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 45;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1D3623260D0F684500981E51 /* B4LAppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 1D3623250D0F684500981E51 /* B4LAppDelegate.m */; };
+		1D60589B0D05DD56006BFB54 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 29B97316FDCFA39411CA2CEA /* main.m */; };
+		1D60589F0D05DD5A006BFB54 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1D30AB110D05D00D00671497 /* Foundation.framework */; };
+		1DF5F4E00D08C38300B7A737 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1DF5F4DF0D08C38300B7A737 /* UIKit.framework */; };
+		1F047EAF10BAC35C00199C74 /* InfoViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 1F047EAE10BAC35C00199C74 /* InfoViewController.m */; };
+		1F047F3210BACDF600199C74 /* About.html in Resources */ = {isa = PBXBuildFile; fileRef = 1F047F3110BACDF600199C74 /* About.html */; };
+		1F0480C710BAF10300199C74 /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 1F0480C610BAF10300199C74 /* Icon.png */; };
+		1F14266D10B03E02009B22DB /* NSObject+SBJSON.m in Sources */ = {isa = PBXBuildFile; fileRef = 1F14266210B03E02009B22DB /* NSObject+SBJSON.m */; };
+		1F14266E10B03E02009B22DB /* NSString+SBJSON.m in Sources */ = {isa = PBXBuildFile; fileRef = 1F14266410B03E02009B22DB /* NSString+SBJSON.m */; };
+		1F14266F10B03E02009B22DB /* SBJSON.m in Sources */ = {isa = PBXBuildFile; fileRef = 1F14266610B03E02009B22DB /* SBJSON.m */; };
+		1F14267010B03E02009B22DB /* SBJsonBase.m in Sources */ = {isa = PBXBuildFile; fileRef = 1F14266810B03E02009B22DB /* SBJsonBase.m */; };
+		1F14267110B03E02009B22DB /* SBJsonParser.m in Sources */ = {isa = PBXBuildFile; fileRef = 1F14266A10B03E02009B22DB /* SBJsonParser.m */; };
+		1F14267210B03E02009B22DB /* SBJsonWriter.m in Sources */ = {isa = PBXBuildFile; fileRef = 1F14266C10B03E02009B22DB /* SBJsonWriter.m */; };
+		1F14283F10B058E3009B22DB /* ActivityItem.m in Sources */ = {isa = PBXBuildFile; fileRef = 1F14283E10B058E3009B22DB /* ActivityItem.m */; };
+		1F14287810B05CA0009B22DB /* ActivityItemsController.m in Sources */ = {isa = PBXBuildFile; fileRef = 1F14287610B05CA0009B22DB /* ActivityItemsController.m */; };
+		1F18523B10B987A00004E8BE /* ActivityItemTableCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 1F18523A10B987A00004E8BE /* ActivityItemTableCell.m */; };
+		1F1D430010B962CE00EB0095 /* PoblishArticleInfoModel.m in Sources */ = {isa = PBXBuildFile; fileRef = 1F1D42FF10B962CE00EB0095 /* PoblishArticleInfoModel.m */; };
+		1F1D430710B968DC00EB0095 /* PoblishArticleInfoJSONResponse.m in Sources */ = {isa = PBXBuildFile; fileRef = 1F1D430610B968DC00EB0095 /* PoblishArticleInfoJSONResponse.m */; };
+		1F1D433F10B96D6E00EB0095 /* ArticleInfoDS.m in Sources */ = {isa = PBXBuildFile; fileRef = 1F1D433E10B96D6E00EB0095 /* ArticleInfoDS.m */; };
+		1F7177E310B2117800264BFD /* Article.m in Sources */ = {isa = PBXBuildFile; fileRef = 1F7177E210B2117800264BFD /* Article.m */; };
+		1F7178D910B2326D00264BFD /* ArticleDetailViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 1F7178D710B2326D00264BFD /* ArticleDetailViewController.m */; };
+		1FA6572110B6D38500597506 /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1FA6572010B6D38500597506 /* QuartzCore.framework */; };
+		1FA6576E10B6D62B00597506 /* libThree20.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 1FA6575210B6D4CE00597506 /* libThree20.a */; };
+		1FA6579610B6D70D00597506 /* Three20.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 1FA6579510B6D70D00597506 /* Three20.bundle */; };
+		1FAFC24C10B580CC00BCD2A6 /* Default.png in Resources */ = {isa = PBXBuildFile; fileRef = 1FAFC24B10B580CC00BCD2A6 /* Default.png */; };
+		1FBFFB8310B825C900EB9053 /* ActivityItemsDS.m in Sources */ = {isa = PBXBuildFile; fileRef = 1FBFFB8210B825C900EB9053 /* ActivityItemsDS.m */; };
+		1FBFFB9710B8285800EB9053 /* ActivityItemsModel.m in Sources */ = {isa = PBXBuildFile; fileRef = 1FBFFB9610B8285800EB9053 /* ActivityItemsModel.m */; };
+		1FBFFBA610B8298400EB9053 /* PoblishSearchResultsModel.m in Sources */ = {isa = PBXBuildFile; fileRef = 1FBFFBA510B8298400EB9053 /* PoblishSearchResultsModel.m */; };
+		1FBFFC7D10B8373100EB9053 /* PoblishJSONResponse.m in Sources */ = {isa = PBXBuildFile; fileRef = 1FBFFC7C10B8373100EB9053 /* PoblishJSONResponse.m */; };
+		1FBFFC8210B837D700EB9053 /* URLModelResponse.m in Sources */ = {isa = PBXBuildFile; fileRef = 1FBFFC8110B837D700EB9053 /* URLModelResponse.m */; };
+		1FFFAFC010CC43D700BC633D /* MREntitiesConverter.m in Sources */ = {isa = PBXBuildFile; fileRef = 1FFFAFBF10CC43D700BC633D /* MREntitiesConverter.m */; };
+		288765FD0DF74451002DB57D /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 288765FC0DF74451002DB57D /* CoreGraphics.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1FA6575110B6D4CE00597506 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1FA6574A10B6D4CD00597506 /* Three20.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = BEF31F3A0F352DF5000DE5D2;
+			remoteInfo = Three20;
+		};
+		1FA6577A10B6D67100597506 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1FA6574A10B6D4CD00597506 /* Three20.xcodeproj */;
+			proxyType = 1;
+			remoteGlobalIDString = BEF31F390F352DF5000DE5D2;
+			remoteInfo = Three20;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1D30AB110D05D00D00671497 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		1D3623240D0F684500981E51 /* B4LAppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = B4LAppDelegate.h; sourceTree = "<group>"; };
+		1D3623250D0F684500981E51 /* B4LAppDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = B4LAppDelegate.m; sourceTree = "<group>"; };
+		1D6058910D05DD3D006BFB54 /* B4L.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = B4L.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1DF5F4DF0D08C38300B7A737 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+		1F047EAD10BAC35C00199C74 /* InfoViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = InfoViewController.h; sourceTree = "<group>"; };
+		1F047EAE10BAC35C00199C74 /* InfoViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = InfoViewController.m; sourceTree = "<group>"; };
+		1F047F3110BACDF600199C74 /* About.html */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.html; path = About.html; sourceTree = "<group>"; };
+		1F0480C610BAF10300199C74 /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		1F14266010B03E02009B22DB /* JSON.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = JSON.h; sourceTree = "<group>"; };
+		1F14266110B03E02009B22DB /* NSObject+SBJSON.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSObject+SBJSON.h"; sourceTree = "<group>"; };
+		1F14266210B03E02009B22DB /* NSObject+SBJSON.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSObject+SBJSON.m"; sourceTree = "<group>"; };
+		1F14266310B03E02009B22DB /* NSString+SBJSON.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSString+SBJSON.h"; sourceTree = "<group>"; };
+		1F14266410B03E02009B22DB /* NSString+SBJSON.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSString+SBJSON.m"; sourceTree = "<group>"; };
+		1F14266510B03E02009B22DB /* SBJSON.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SBJSON.h; sourceTree = "<group>"; };
+		1F14266610B03E02009B22DB /* SBJSON.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SBJSON.m; sourceTree = "<group>"; };
+		1F14266710B03E02009B22DB /* SBJsonBase.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SBJsonBase.h; sourceTree = "<group>"; };
+		1F14266810B03E02009B22DB /* SBJsonBase.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SBJsonBase.m; sourceTree = "<group>"; };
+		1F14266910B03E02009B22DB /* SBJsonParser.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SBJsonParser.h; sourceTree = "<group>"; };
+		1F14266A10B03E02009B22DB /* SBJsonParser.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SBJsonParser.m; sourceTree = "<group>"; };
+		1F14266B10B03E02009B22DB /* SBJsonWriter.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SBJsonWriter.h; sourceTree = "<group>"; };
+		1F14266C10B03E02009B22DB /* SBJsonWriter.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SBJsonWriter.m; sourceTree = "<group>"; };
+		1F14283D10B058E3009B22DB /* ActivityItem.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ActivityItem.h; sourceTree = "<group>"; };
+		1F14283E10B058E3009B22DB /* ActivityItem.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ActivityItem.m; sourceTree = "<group>"; };
+		1F14287510B05CA0009B22DB /* ActivityItemsController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ActivityItemsController.h; sourceTree = "<group>"; };
+		1F14287610B05CA0009B22DB /* ActivityItemsController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ActivityItemsController.m; sourceTree = "<group>"; };
+		1F18523910B987A00004E8BE /* ActivityItemTableCell.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ActivityItemTableCell.h; sourceTree = "<group>"; };
+		1F18523A10B987A00004E8BE /* ActivityItemTableCell.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ActivityItemTableCell.m; sourceTree = "<group>"; };
+		1F1D42F710B961A800EB0095 /* ArticleInfoModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ArticleInfoModel.h; sourceTree = "<group>"; };
+		1F1D42FE10B962CE00EB0095 /* PoblishArticleInfoModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PoblishArticleInfoModel.h; sourceTree = "<group>"; };
+		1F1D42FF10B962CE00EB0095 /* PoblishArticleInfoModel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PoblishArticleInfoModel.m; sourceTree = "<group>"; };
+		1F1D430510B968DC00EB0095 /* PoblishArticleInfoJSONResponse.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PoblishArticleInfoJSONResponse.h; sourceTree = "<group>"; };
+		1F1D430610B968DC00EB0095 /* PoblishArticleInfoJSONResponse.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PoblishArticleInfoJSONResponse.m; sourceTree = "<group>"; };
+		1F1D433D10B96D6E00EB0095 /* ArticleInfoDS.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ArticleInfoDS.h; sourceTree = "<group>"; };
+		1F1D433E10B96D6E00EB0095 /* ArticleInfoDS.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ArticleInfoDS.m; sourceTree = "<group>"; };
+		1F7177E110B2117800264BFD /* Article.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Article.h; sourceTree = "<group>"; };
+		1F7177E210B2117800264BFD /* Article.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Article.m; sourceTree = "<group>"; };
+		1F7178D610B2326D00264BFD /* ArticleDetailViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ArticleDetailViewController.h; sourceTree = "<group>"; };
+		1F7178D710B2326D00264BFD /* ArticleDetailViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ArticleDetailViewController.m; sourceTree = "<group>"; };
+		1FA6572010B6D38500597506 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+		1FA6574A10B6D4CD00597506 /* Three20.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = Three20.xcodeproj; path = "../facebook-three20/src/Three20.xcodeproj"; sourceTree = SOURCE_ROOT; };
+		1FA6579510B6D70D00597506 /* Three20.bundle */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.plug-in"; name = Three20.bundle; path = "../facebook-three20/src/Three20.bundle"; sourceTree = SOURCE_ROOT; };
+		1FAFC24B10B580CC00BCD2A6 /* Default.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Default.png; sourceTree = "<group>"; };
+		1FBFFB8110B825C900EB9053 /* ActivityItemsDS.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ActivityItemsDS.h; sourceTree = "<group>"; };
+		1FBFFB8210B825C900EB9053 /* ActivityItemsDS.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ActivityItemsDS.m; sourceTree = "<group>"; };
+		1FBFFB9510B8285800EB9053 /* ActivityItemsModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ActivityItemsModel.h; sourceTree = "<group>"; };
+		1FBFFB9610B8285800EB9053 /* ActivityItemsModel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ActivityItemsModel.m; sourceTree = "<group>"; };
+		1FBFFBA410B8298400EB9053 /* PoblishSearchResultsModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PoblishSearchResultsModel.h; sourceTree = "<group>"; };
+		1FBFFBA510B8298400EB9053 /* PoblishSearchResultsModel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PoblishSearchResultsModel.m; sourceTree = "<group>"; };
+		1FBFFC7B10B8373100EB9053 /* PoblishJSONResponse.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PoblishJSONResponse.h; sourceTree = "<group>"; };
+		1FBFFC7C10B8373100EB9053 /* PoblishJSONResponse.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PoblishJSONResponse.m; sourceTree = "<group>"; };
+		1FBFFC8010B837D700EB9053 /* URLModelResponse.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = URLModelResponse.h; sourceTree = "<group>"; };
+		1FBFFC8110B837D700EB9053 /* URLModelResponse.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = URLModelResponse.m; sourceTree = "<group>"; };
+		1FFFAFBE10CC43D700BC633D /* MREntitiesConverter.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = MREntitiesConverter.h; path = ../Poblish/MREntitiesConverter.h; sourceTree = SOURCE_ROOT; };
+		1FFFAFBF10CC43D700BC633D /* MREntitiesConverter.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = MREntitiesConverter.m; path = ../Poblish/MREntitiesConverter.m; sourceTree = SOURCE_ROOT; };
+		288765FC0DF74451002DB57D /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		29B97316FDCFA39411CA2CEA /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		32CA4F630368D1EE00C91783 /* B4L_Prefix.pch */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = B4L_Prefix.pch; sourceTree = "<group>"; };
+		8D1107310486CEB800E47090 /* B4L-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "B4L-Info.plist"; plistStructureDefinitionIdentifier = "com.apple.xcode.plist.structure-definition.iphone.info-plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1D60588F0D05DD3D006BFB54 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1D60589F0D05DD5A006BFB54 /* Foundation.framework in Frameworks */,
+				1DF5F4E00D08C38300B7A737 /* UIKit.framework in Frameworks */,
+				288765FD0DF74451002DB57D /* CoreGraphics.framework in Frameworks */,
+				1FA6572110B6D38500597506 /* QuartzCore.framework in Frameworks */,
+				1FA6576E10B6D62B00597506 /* libThree20.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		080E96DDFE201D6D7F000001 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				1F14265F10B03E02009B22DB /* JSON */,
+				1F1D42C510B95B7000EB0095 /* Poblish API */,
+				1F1D42C610B95BA500EB0095 /* Data Sources */,
+				1F1D42DD10B95CBD00EB0095 /* List View */,
+				1FBFFC0F10B82DBA00EB9053 /* Detail View */,
+				1F047EAB10BAC34100199C74 /* Info View */,
+				1FBFFBA210B8297200EB9053 /* Model */,
+				1D3623240D0F684500981E51 /* B4LAppDelegate.h */,
+				1D3623250D0F684500981E51 /* B4LAppDelegate.m */,
+				1FFFAFBE10CC43D700BC633D /* MREntitiesConverter.h */,
+				1FFFAFBF10CC43D700BC633D /* MREntitiesConverter.m */,
+				1F18523910B987A00004E8BE /* ActivityItemTableCell.h */,
+				1F18523A10B987A00004E8BE /* ActivityItemTableCell.m */,
+			);
+			path = Classes;
+			sourceTree = "<group>";
+		};
+		19C28FACFE9D520D11CA2CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1D6058910D05DD3D006BFB54 /* B4L.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1F047EAB10BAC34100199C74 /* Info View */ = {
+			isa = PBXGroup;
+			children = (
+				1F047EAD10BAC35C00199C74 /* InfoViewController.h */,
+				1F047EAE10BAC35C00199C74 /* InfoViewController.m */,
+			);
+			name = "Info View";
+			sourceTree = "<group>";
+		};
+		1F14265F10B03E02009B22DB /* JSON */ = {
+			isa = PBXGroup;
+			children = (
+				1F14266010B03E02009B22DB /* JSON.h */,
+				1F14266110B03E02009B22DB /* NSObject+SBJSON.h */,
+				1F14266210B03E02009B22DB /* NSObject+SBJSON.m */,
+				1F14266310B03E02009B22DB /* NSString+SBJSON.h */,
+				1F14266410B03E02009B22DB /* NSString+SBJSON.m */,
+				1F14266510B03E02009B22DB /* SBJSON.h */,
+				1F14266610B03E02009B22DB /* SBJSON.m */,
+				1F14266710B03E02009B22DB /* SBJsonBase.h */,
+				1F14266810B03E02009B22DB /* SBJsonBase.m */,
+				1F14266910B03E02009B22DB /* SBJsonParser.h */,
+				1F14266A10B03E02009B22DB /* SBJsonParser.m */,
+				1F14266B10B03E02009B22DB /* SBJsonWriter.h */,
+				1F14266C10B03E02009B22DB /* SBJsonWriter.m */,
+			);
+			path = JSON;
+			sourceTree = "<group>";
+		};
+		1F1D42C510B95B7000EB0095 /* Poblish API */ = {
+			isa = PBXGroup;
+			children = (
+				1F7177E110B2117800264BFD /* Article.h */,
+				1F7177E210B2117800264BFD /* Article.m */,
+				1F14283D10B058E3009B22DB /* ActivityItem.h */,
+				1F14283E10B058E3009B22DB /* ActivityItem.m */,
+			);
+			name = "Poblish API";
+			sourceTree = "<group>";
+		};
+		1F1D42C610B95BA500EB0095 /* Data Sources */ = {
+			isa = PBXGroup;
+			children = (
+				1FBFFB8110B825C900EB9053 /* ActivityItemsDS.h */,
+				1FBFFB8210B825C900EB9053 /* ActivityItemsDS.m */,
+				1F1D433D10B96D6E00EB0095 /* ArticleInfoDS.h */,
+				1F1D433E10B96D6E00EB0095 /* ArticleInfoDS.m */,
+			);
+			name = "Data Sources";
+			sourceTree = "<group>";
+		};
+		1F1D42DD10B95CBD00EB0095 /* List View */ = {
+			isa = PBXGroup;
+			children = (
+				1F14287510B05CA0009B22DB /* ActivityItemsController.h */,
+				1F14287610B05CA0009B22DB /* ActivityItemsController.m */,
+			);
+			name = "List View";
+			sourceTree = "<group>";
+		};
+		1F1D42F110B9614A00EB0095 /* Activity Items */ = {
+			isa = PBXGroup;
+			children = (
+				1FBFFB9510B8285800EB9053 /* ActivityItemsModel.h */,
+				1FBFFB9610B8285800EB9053 /* ActivityItemsModel.m */,
+				1FBFFBA410B8298400EB9053 /* PoblishSearchResultsModel.h */,
+				1FBFFBA510B8298400EB9053 /* PoblishSearchResultsModel.m */,
+				1FBFFC7B10B8373100EB9053 /* PoblishJSONResponse.h */,
+				1FBFFC7C10B8373100EB9053 /* PoblishJSONResponse.m */,
+			);
+			name = "Activity Items";
+			sourceTree = "<group>";
+		};
+		1F1D42F210B9615F00EB0095 /* Articles */ = {
+			isa = PBXGroup;
+			children = (
+				1F1D42F710B961A800EB0095 /* ArticleInfoModel.h */,
+				1F1D42FE10B962CE00EB0095 /* PoblishArticleInfoModel.h */,
+				1F1D42FF10B962CE00EB0095 /* PoblishArticleInfoModel.m */,
+				1F1D430510B968DC00EB0095 /* PoblishArticleInfoJSONResponse.h */,
+				1F1D430610B968DC00EB0095 /* PoblishArticleInfoJSONResponse.m */,
+			);
+			name = Articles;
+			sourceTree = "<group>";
+		};
+		1FA6574B10B6D4CD00597506 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1FA6575210B6D4CE00597506 /* libThree20.a */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1FBFFBA210B8297200EB9053 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				1FBFFC8010B837D700EB9053 /* URLModelResponse.h */,
+				1FBFFC8110B837D700EB9053 /* URLModelResponse.m */,
+				1F1D42F110B9614A00EB0095 /* Activity Items */,
+				1F1D42F210B9615F00EB0095 /* Articles */,
+			);
+			name = Model;
+			sourceTree = "<group>";
+		};
+		1FBFFC0F10B82DBA00EB9053 /* Detail View */ = {
+			isa = PBXGroup;
+			children = (
+				1F7178D610B2326D00264BFD /* ArticleDetailViewController.h */,
+				1F7178D710B2326D00264BFD /* ArticleDetailViewController.m */,
+			);
+			name = "Detail View";
+			sourceTree = "<group>";
+		};
+		29B97314FDCFA39411CA2CEA /* CustomTemplate */ = {
+			isa = PBXGroup;
+			children = (
+				080E96DDFE201D6D7F000001 /* Classes */,
+				29B97315FDCFA39411CA2CEA /* Other Sources */,
+				29B97317FDCFA39411CA2CEA /* Resources */,
+				29B97323FDCFA39411CA2CEA /* Frameworks */,
+				19C28FACFE9D520D11CA2CBB /* Products */,
+			);
+			name = CustomTemplate;
+			sourceTree = "<group>";
+		};
+		29B97315FDCFA39411CA2CEA /* Other Sources */ = {
+			isa = PBXGroup;
+			children = (
+				32CA4F630368D1EE00C91783 /* B4L_Prefix.pch */,
+				29B97316FDCFA39411CA2CEA /* main.m */,
+			);
+			name = "Other Sources";
+			sourceTree = "<group>";
+		};
+		29B97317FDCFA39411CA2CEA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1FA6579510B6D70D00597506 /* Three20.bundle */,
+				8D1107310486CEB800E47090 /* B4L-Info.plist */,
+				1F0480C610BAF10300199C74 /* Icon.png */,
+				1F047F3110BACDF600199C74 /* About.html */,
+				1FAFC24B10B580CC00BCD2A6 /* Default.png */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		29B97323FDCFA39411CA2CEA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1FA6574A10B6D4CD00597506 /* Three20.xcodeproj */,
+				1FA6572010B6D38500597506 /* QuartzCore.framework */,
+				1DF5F4DF0D08C38300B7A737 /* UIKit.framework */,
+				1D30AB110D05D00D00671497 /* Foundation.framework */,
+				288765FC0DF74451002DB57D /* CoreGraphics.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1D6058900D05DD3D006BFB54 /* B4L */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1D6058960D05DD3E006BFB54 /* Build configuration list for PBXNativeTarget "B4L" */;
+			buildPhases = (
+				1D60588D0D05DD3D006BFB54 /* Resources */,
+				1D60588E0D05DD3D006BFB54 /* Sources */,
+				1D60588F0D05DD3D006BFB54 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1FA6577B10B6D67100597506 /* PBXTargetDependency */,
+			);
+			name = B4L;
+			productName = B4L;
+			productReference = 1D6058910D05DD3D006BFB54 /* B4L.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		29B97313FDCFA39411CA2CEA /* Project object */ = {
+			isa = PBXProject;
+			buildConfigurationList = C01FCF4E08A954540054247B /* Build configuration list for PBXProject "B4L" */;
+			compatibilityVersion = "Xcode 3.1";
+			hasScannedForEncodings = 1;
+			mainGroup = 29B97314FDCFA39411CA2CEA /* CustomTemplate */;
+			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = 1FA6574B10B6D4CD00597506 /* Products */;
+					ProjectRef = 1FA6574A10B6D4CD00597506 /* Three20.xcodeproj */;
+				},
+			);
+			projectRoot = "";
+			targets = (
+				1D6058900D05DD3D006BFB54 /* B4L */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXReferenceProxy section */
+		1FA6575210B6D4CE00597506 /* libThree20.a */ = {
+			isa = PBXReferenceProxy;
+			fileType = archive.ar;
+			path = libThree20.a;
+			remoteRef = 1FA6575110B6D4CE00597506 /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+/* End PBXReferenceProxy section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1D60588D0D05DD3D006BFB54 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1FAFC24C10B580CC00BCD2A6 /* Default.png in Resources */,
+				1FA6579610B6D70D00597506 /* Three20.bundle in Resources */,
+				1F047F3210BACDF600199C74 /* About.html in Resources */,
+				1F0480C710BAF10300199C74 /* Icon.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1D60588E0D05DD3D006BFB54 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1D60589B0D05DD56006BFB54 /* main.m in Sources */,
+				1D3623260D0F684500981E51 /* B4LAppDelegate.m in Sources */,
+				1F14266D10B03E02009B22DB /* NSObject+SBJSON.m in Sources */,
+				1F14266E10B03E02009B22DB /* NSString+SBJSON.m in Sources */,
+				1F14266F10B03E02009B22DB /* SBJSON.m in Sources */,
+				1F14267010B03E02009B22DB /* SBJsonBase.m in Sources */,
+				1F14267110B03E02009B22DB /* SBJsonParser.m in Sources */,
+				1F14267210B03E02009B22DB /* SBJsonWriter.m in Sources */,
+				1F14283F10B058E3009B22DB /* ActivityItem.m in Sources */,
+				1F14287810B05CA0009B22DB /* ActivityItemsController.m in Sources */,
+				1F7177E310B2117800264BFD /* Article.m in Sources */,
+				1F7178D910B2326D00264BFD /* ArticleDetailViewController.m in Sources */,
+				1FBFFB8310B825C900EB9053 /* ActivityItemsDS.m in Sources */,
+				1FBFFB9710B8285800EB9053 /* ActivityItemsModel.m in Sources */,
+				1FBFFBA610B8298400EB9053 /* PoblishSearchResultsModel.m in Sources */,
+				1FBFFC7D10B8373100EB9053 /* PoblishJSONResponse.m in Sources */,
+				1FBFFC8210B837D700EB9053 /* URLModelResponse.m in Sources */,
+				1F1D430010B962CE00EB0095 /* PoblishArticleInfoModel.m in Sources */,
+				1F1D430710B968DC00EB0095 /* PoblishArticleInfoJSONResponse.m in Sources */,
+				1F1D433F10B96D6E00EB0095 /* ArticleInfoDS.m in Sources */,
+				1F18523B10B987A00004E8BE /* ActivityItemTableCell.m in Sources */,
+				1F047EAF10BAC35C00199C74 /* InfoViewController.m in Sources */,
+				1FFFAFC010CC43D700BC633D /* MREntitiesConverter.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1FA6577B10B6D67100597506 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Three20;
+			targetProxy = 1FA6577A10B6D67100597506 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1D6058940D05DD3E006BFB54 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"$(SRCROOT)/../JSON_2.2.2\"",
+				);
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = B4L_Prefix.pch;
+				INFOPLIST_FILE = "B4L-Info.plist";
+				PRODUCT_NAME = B4L;
+			};
+			name = Debug;
+		};
+		1D6058950D05DD3E006BFB54 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				COPY_PHASE_STRIP = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"$(SRCROOT)/../JSON_2.2.2\"",
+				);
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = B4L_Prefix.pch;
+				INFOPLIST_FILE = "B4L-Info.plist";
+				PRODUCT_NAME = B4L;
+				"PROVISIONING_PROFILE[sdk=iphoneos*]" = "";
+				RUN_CLANG_STATIC_ANALYZER = YES;
+			};
+			name = Release;
+		};
+		C01FCF4F08A954540054247B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_32_BIT)";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				GCC_C_LANGUAGE_STANDARD = c99;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				PREBINDING = NO;
+				SDKROOT = iphoneos3.1.2;
+			};
+			name = Debug;
+		};
+		C01FCF5008A954540054247B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_32_BIT)";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "Don't Code Sign";
+				GCC_C_LANGUAGE_STANDARD = c99;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				HEADER_SEARCH_PATHS = "\"/Users/andrewregan/Development/iPhone/facebook-three20/src\"/**";
+				IPHONEOS_DEPLOYMENT_TARGET = 2.0;
+				LIBRARY_SEARCH_PATHS = "";
+				OTHER_LDFLAGS = (
+					"-all_load",
+					"-ObjC",
+				);
+				PREBINDING = NO;
+				"PROVISIONING_PROFILE[sdk=iphoneos*]" = "";
+				SDKROOT = iphoneos3.1.2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1D6058960D05DD3E006BFB54 /* Build configuration list for PBXNativeTarget "B4L" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1D6058940D05DD3E006BFB54 /* Debug */,
+				1D6058950D05DD3E006BFB54 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C01FCF4E08A954540054247B /* Build configuration list for PBXProject "B4L" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C01FCF4F08A954540054247B /* Debug */,
+				C01FCF5008A954540054247B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 29B97313FDCFA39411CA2CEA /* Project object */;
+}
